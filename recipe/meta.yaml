@@ -1,14 +1,14 @@
 {% set name = "pz-rail-sklearn" %}
-{% set version = "2.0.3" %}
-{% set python_min = "3.11" %}
+{% set version = "2.1.0" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pz_rail_sklearn-{{ version }}.tar.gz
-  sha256: 204054cd63fc2475d765403f96cd12d7e580c1b5a908cbabe1fc7936226ce4f5
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pz_rail_sklearn-{{ version }}.tar.gz
+  sha256: d65d79fadf2a7db3ed7b36e87d3413ca3a107f0a58744b0d18601545649c0843
 
 build:
   noarch: python
